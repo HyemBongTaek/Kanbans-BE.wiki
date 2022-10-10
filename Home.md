@@ -2,6 +2,7 @@
 ## 코코리
 함께하는 협업툴 코코리입니다.
 <br />
+<br />
 
 ## 함께한 팀원들
 Front-end |Back-end|Back-end|
